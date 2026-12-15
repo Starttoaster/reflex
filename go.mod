@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/anthropics/anthropic-sdk-go v1.84.0
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
